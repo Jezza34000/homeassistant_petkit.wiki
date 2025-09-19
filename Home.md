@@ -1,7 +1,5 @@
 ## Welcome to the Petkit Integration Wiki
 
-## 📖 Navigation
-
 - **[Installation](Installation)** - Complete installation guide via HACS
 - **[Configuration](Configuration)** - Basic and advanced configuration
 - **[Supported Devices](Supported-Devices)** - Complete list of compatible devices
