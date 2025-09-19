@@ -64,40 +64,34 @@ The Petkit integration allows you to access all your media from Petkit devices d
 ### Food Feeders
 - **Eat**: Pet eating
 - **Feed**: Food dispensing
-- **Approach**: Pet approaching
-- **Leave**: Pet leaving
+- **Pet**: Pet approaching
+- **Dish_before**: Dish before (picture only)
+- **Dish_after**: Dish after (picture only)
 
 ### Automatic Litters
 - **Toileting**: Litter box usage
-- **Enter**: Entering litter box
-- **Exit**: Exiting litter box
-- **Cleaning**: Cleaning cycle
+- **Pet**: Pet approaching
+- **Waste_check**: Waste_check (picture only)
 
-### Fountains
-- **Drink**: Pet drinking
-- **Approach**: Approaching fountain
 
 ## 🗂️ File Organization
 
 ### Folder Structure
 ```
 /media/petkit/
-├── images/
-│   ├── feeder_name/
-│   │   ├── 2025-09-19_eat_001.jpg
-│   │   └── 2025-09-19_feed_002.jpg
-│   └── litter_name/
-│       └── 2025-09-19_toileting_001.jpg
-└── videos/
-    ├── feeder_name/
-    │   ├── 2025-09-19_eat_001.mp4
-    │   └── 2025-09-19_feed_002.mp4
-    └── litter_name/
-        └── 2025-09-19_toileting_001.mp4
+└── device_id/
+    └── YYYYMMDD/ # date YYYY MM DD
+        └── event_type/ # pet, toileting, dish_before, dish_after, feed...
+            ├── snapshot/ # snapshot files
+            |   ├── [DEVICE_ID]_[TIMESTAMP].jpg
+            |   └── [DEVICE_ID]_[TIMESTAMP].jpg
+            └── video/ # video files
+                ├── [DEVICE_ID]_[TIMESTAMP].avi
+                └── [DEVICE_ID]_[TIMESTAMP].avi
 ```
 
 ### Naming Convention
-Format: `YYYY-MM-DD_[event]_[number].[extension]`
+Format: `[DEVICE_ID]_[TIMESTAMP].[extension]`
 
 Examples:
 - `2025-09-19_eat_001.jpg`
@@ -133,32 +127,3 @@ Media can be integrated into your custom cards for direct access from your dashb
 - Check configured event types
 - Verify refresh interval
 
-### Useful Logs
-
-To diagnose issues:
-1. Enable debug mode for `custom_components.petkit`
-2. Check Home Assistant logs
-3. Join our [Discord](https://discord.gg/Va8DrmtweP) for help
-
-## 📊 Usage Monitoring
-
-### Created Entities
-The integration automatically creates entities for:
-- Number of photos downloaded today
-- Number of videos downloaded today
-- Storage space used
-- Last media sync
-
-### Possible Automations
-You can create automations for:
-- Notifications on new media
-- Automatic cleanup of old files
-- Storage space alerts
-- Automatic cloud backup
-
-## Next Steps
-
-Once your media is configured, check:
-- [Recommended Cards](Recommended-Cards) to display your media
-- [Configuration](Configuration) to adjust settings
-- [Troubleshooting](Troubleshooting) for display issues
