@@ -6,6 +6,7 @@
 - **[Configuration](Configuration)** - Basic and advanced configuration
 - **[Media Management](Media-Management)** - Photo and video management
 - **[Recommended Cards](Recommended-Cards)** - Custom cards to enhance your dashboard
+- **[Translations](Translations)** - Language support and contribution guide
 - **[Troubleshooting](Troubleshooting)** - Solutions to common problems
 - **[Development](Development)** - Guide for contributors
 
