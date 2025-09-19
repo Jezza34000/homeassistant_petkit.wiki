@@ -17,16 +17,10 @@ Click this button to open the repository directly in HACS:
 If the automatic button doesn't work, follow these steps:
 
 1. Open HACS (Home Assistant Community Store)
-2. Click on the three dots in the top right corner
-3. Click on `Custom repositories`
-4. In the Repository field, enter: `https://github.com/Jezza34000/homeassistant_petkit/`
-5. In the Category field, select `Integration`
-6. Click `Add`
-7. Search for `Petkit` in the integrations list
-8. Install the integration
-9. Restart Home Assistant
-10. Go to `Settings` → `Integrations` → `Add Integration` → search for `Petkit`
-11. Follow the instructions to configure the integration
+2. Search for `Petkit` in the integrations list
+3. Install the integration
+4. Restart Home Assistant
+5. After restart, you should see the Petkit integration available in: `Settings` → `Devices & Services` → `Add Integration` → search for `Petkit`
 
 ## Manual Installation (without HACS)
 
@@ -36,7 +30,7 @@ If you don't want to use HACS, you can install the integration manually:
 2. Extract the archive
 3. Copy the `custom_components/petkit` folder to your Home Assistant `custom_components` folder
 4. Restart Home Assistant
-5. After restart, you should see the Petkit integration available in: `Settings` → `Devices & Services` → `Add Integration`
+5. After restart, you should see the Petkit integration available in: `Settings` → `Devices & Services` → `Add Integration` → search for `Petkit`
 
 ## Next Steps
 
