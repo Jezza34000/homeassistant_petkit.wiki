@@ -11,7 +11,7 @@
 - **[Troubleshooting](Troubleshooting)** - Solutions to common problems
 - **[Development](Development)** - Guide for contributors
 
-## 🆘 Need help?
+## 🛟 Need help?
 
 [![Discord][discord-shield]][discord]
 [![Community Forum][forum-shield]][forum]
