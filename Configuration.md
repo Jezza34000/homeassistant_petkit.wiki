@@ -60,22 +60,6 @@ Basic configuration is simple, just follow the instructions when setting up the 
 - **Enable bluetooth relay**: Enables bluetooth relay for fountains with bluetooth, you need a relay device (default: enabled)
 - **Bluetooth refresh interval**: The interval in minutes to scan bluetooth devices (default: 30)
 
-## Available Languages
-
-This integration is available in the following languages:
-
-- English
-- Polish (thanks to @Chriserus)
-- Spanish (thanks to @joasara)
-- French
-- German
-- Italian
-- Chinese (thanks to @pujiaxun & @LvWind)
-- Ukrainian (thanks to @PolarWooolf)
-- Russian (thanks to @PolarWooolf)
-- Swedish (thanks to @el97)
-
-> Some translations have been AI-generated and may not be accurate. If you see an error, please open a pull request with the correction.
 
 ## Configuration Troubleshooting
 
