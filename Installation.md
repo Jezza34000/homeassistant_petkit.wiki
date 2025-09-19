@@ -22,10 +22,10 @@ If the automatic button doesn't work, follow these steps:
 4. In the Repository field, enter: `https://github.com/Jezza34000/homeassistant_petkit/`
 5. In the Category field, select `Integration`
 6. Click `Add`
-7. Search for `Petkit Smart Devices` in the integrations list
+7. Search for `Petkit` in the integrations list
 8. Install the integration
 9. Restart Home Assistant
-10. Go to `Settings` → `Integrations` → `Add Integration` → search for `Petkit Smart Devices`
+10. Go to `Settings` → `Integrations` → `Add Integration` → search for `Petkit`
 11. Follow the instructions to configure the integration
 
 ## Manual Installation (without HACS)
@@ -36,12 +36,7 @@ If you don't want to use HACS, you can install the integration manually:
 2. Extract the archive
 3. Copy the `custom_components/petkit` folder to your Home Assistant `custom_components` folder
 4. Restart Home Assistant
-5. Add the integration via the user interface
-
-## Installation Verification
-
-After restart, you should see the Petkit Smart Devices integration available in:
-- `Settings` → `Integrations` → `Add Integration`
+5. After restart, you should see the Petkit integration available in: `Settings` → `Devices & Services` → `Add Integration`
 
 ## Next Steps
 
