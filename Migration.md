@@ -11,4 +11,8 @@ If you're currently using the [RobertD502/home-assistant-petkit](https://github.
 
 That's it! 🎉
 
+No manual configuration or re-entry of credentials is required.
+Your existing credentials (username, password, and region) will be automatically preserved. \
+
+✅🆕 New entities and features will be automatically created and available.
 
