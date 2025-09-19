@@ -1,11 +1,11 @@
 ## Welcome to the Petkit Integration Wiki
 
-- **[Installation](Installation)** - Complete installation guide via HACS
-- **[Configuration](Configuration)** - Basic and advanced configuration
 - **[Supported Devices](Supported-Devices)** - Complete list of compatible devices
+- **[Installation](Installation)** - Complete installation guide via HACS
+- **[Migration](Migration)** - Migration from RobertD502 integration
+- **[Configuration](Configuration)** - Basic and advanced configuration
 - **[Media Management](Media-Management)** - Photo and video management
 - **[Recommended Cards](Recommended-Cards)** - Custom cards to enhance your dashboard
-- **[Migration](Migration)** - Migration from RobertD502 integration
 - **[Troubleshooting](Troubleshooting)** - Solutions to common problems
 - **[Development](Development)** - Guide for contributors
 
