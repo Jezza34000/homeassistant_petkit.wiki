@@ -23,6 +23,7 @@
 | PuraMax 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t4.png" width="40"/></a> | ✅ Supported |
 | Purobot Max Pro | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t5.png" width="40"/></a> | ✅ Supported |
 | Purobot Ultra | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t6.png" width="40"/></a> | ✅ Supported |
+| Purobot Crystal Duo |  | ✅ Supported |
 
 ## ⛲ Water Fountains
 
