@@ -29,6 +29,7 @@ device:
     - 1 -> dispensed_schedule
     - 2 -> dispensed_remote
     - 3 -> dispensed_local
+    - 6 -> unknown
     - 7 -> cancelled
     - 8 -> skipped
     - 9 -> error
@@ -54,6 +55,10 @@ display:
     color: var(--success-color)
     icon: mdi:account-check
     label: Dispensed (locally)
+  unknown:
+    color: var(--warning-color)
+    icon: mdi:progress-question
+    label: Unknown
   cancelled:
     color: var(--warning-color)
     icon: mdi:cancel
