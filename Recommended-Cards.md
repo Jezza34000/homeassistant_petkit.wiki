@@ -58,7 +58,7 @@ display:
   unknown:
     color: var(--warning-color)
     icon: mdi:progress-question
-    label: Unknown
+    label: Unknown state
   cancelled:
     color: var(--warning-color)
     icon: mdi:cancel
