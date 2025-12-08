@@ -1,18 +1,24 @@
 # Migration from RobertD502/home-assistant-petkit
 
-If you're currently using the [RobertD502/home-assistant-petkit](https://github.com/RobertD502/home-assistant-petkit) integration, migrating to this new integration is simple and seamless!
+If you're currently using the [RobertD502/home-assistant-petkit](https://github.com/RobertD502/home-assistant-petkit) please note that a clean reinstall is required.
+Devices and entities from the previous integration are not compatible with this new version.
 
 ## 🚀 Migration Process
 
 ### Migration Steps
 
-1. **Install this integration** without removing the old one
-2. **Restart** Home Assitant.
-3. **Start this integration** No manual configuration or re-entry of credentials is required. Your existing credentials (username, password, and region) will be automatically migrated from old one 
-2. **Remove** the old one
-2. **Restart Home Assistant** to apply changes
+1. Remove the old integration completely from Home Assistant
+(including devices, entities, and configuration).
+
+2. Restart Home Assistant to ensure all remnants of the old integration are fully cleared.
+
+3. Install this integration as a fresh new setup.
+
+4. Restart Home Assistant again to apply all changes.
+
+5. Configure the integration normally. Credentials (username, password, region) must be entered again.
 
 That's it! 🎉
 
-⚠️⚠️⚠️ Since you are switching to a different integration, it is not possible to keep exactly the same entity IDs. You will need to manually update entity names in your automations and dashboards.
+This process guarantees a clean environment and avoids duplicated devices or broken entities.
 
