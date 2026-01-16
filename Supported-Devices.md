@@ -12,7 +12,7 @@
 | Fresh Element Gemini | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4s.png" width="40"/></a> | ✅ Supported |
 | YumShare Solo | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4h.png" width="40"/></a> | ✅ Supported |
 | YumShare Dual-hopper | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.png" width="40"/></a> | ✅ Supported |
-| YumShare Dual-hopper 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
+| YumShare Dual-hopper 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.2.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
 
 
 ## 🚽 Automatic Litters
@@ -23,9 +23,9 @@
 | PuraMax | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t4.1.png" width="40"/></a> | ✅ Supported |
 | PuraMax 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t4.png" width="40"/></a> | ✅ Supported |
 | Purobot Max Pro | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t5.png" width="40"/></a> | ✅ Supported |
-| Purobot Max Pro 2 |  | ⏳ Awaiting tester confirmation... |
+| Purobot Max Pro 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t5.2.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
 | Purobot Ultra | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t6.png" width="40"/></a> | ✅ Supported |
-| Purobot Crystal Duo |  | ✅ Supported |
+| Purobot Crystal Duo | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t7.png" width="40"/></a> | ✅ Supported |
 
 ## ⛲ Water Fountains
 
@@ -36,8 +36,8 @@
 | Eversweet 3 Pro UVC | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/6w5.png" width="40"/></a> | ✅ Supported |
 | Eversweet 5 Mini | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/2w5.png" width="40"/></a> | ✅ Supported |
 | Eversweet Max | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.png" width="40"/></a> | ✅ Supported |
-| Eversweet Max 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
-| Eversweet Max 2 UVC | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
+| Eversweet Max 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.2.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
+| Eversweet Max 2 UVC | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.3.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
 
 ## 🧴 Air Purifiers
 
