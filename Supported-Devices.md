@@ -12,7 +12,7 @@
 | Fresh Element Gemini | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4s.png" width="40"/></a> | ✅ Supported |
 | YumShare Solo | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4h.png" width="40"/></a> | ✅ Supported |
 | YumShare Dual-hopper | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.png" width="40"/></a> | ✅ Supported |
-| YumShare Dual-hopper 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.2.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
+| YumShare Dual-hopper 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.2.png" width="40"/></a> | ✅ Supported |
 
 
 ## 🚽 Automatic Litters
