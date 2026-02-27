@@ -1,7 +1,7 @@
 
-## 🌐 Traduction state
+# ➡️ Click here to use Weblate and participate at translation :
 
-[![État de la traduction](https://hosted.weblate.org/widget/homeassistant_petkit/homeassistant_petkit/multi-auto.svg)](https://hosted.weblate.org/engage/homeassistant_petkit/)
+[![État de la traduction](https://hosted.weblate.org/widget/homeassistant_petkit/homeassistant_petkit/287x66-white.png)](https://hosted.weblate.org/engage/homeassistant_petkit/)
 
 ## 🌐 Available languages 
 
@@ -18,4 +18,6 @@ This integration is available in the following languages:
 - Russian (thanks to @PolarWooolf)
 - Swedish (thanks to @el97)
 
-** Traduction help
+## 🌐 Translations state
+
+[![État de la traduction](https://hosted.weblate.org/widget/homeassistant_petkit/homeassistant_petkit/multi-auto.svg)](https://hosted.weblate.org/engage/homeassistant_petkit/)
