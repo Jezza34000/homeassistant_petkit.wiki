@@ -36,8 +36,8 @@
 | Eversweet 3 Pro UVC | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/6w5.png" width="40"/></a> | ✅ Supported |
 | Eversweet 5 Mini | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/2w5.png" width="40"/></a> | ✅ Supported |
 | Eversweet Max | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.png" width="40"/></a> | ✅ Supported |
-| Eversweet Max 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.2.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
-| Eversweet Max 2 UVC | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.3.png" width="40"/></a> | ⏳ Awaiting tester confirmation... |
+| Eversweet Max 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.2.png" width="40"/></a> | ✅ Supported |
+| Eversweet Max 2 UVC | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.3.png" width="40"/></a> | ✅ Supported |
 
 ## 🧴 Air Purifiers
 
