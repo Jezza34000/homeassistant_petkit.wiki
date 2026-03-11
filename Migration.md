@@ -1,4 +1,4 @@
-# Migration from RobertD502/home-assistant-petkit
+# Migration from other Petkit integration
 
 If you're currently using the [RobertD502/home-assistant-petkit](https://github.com/RobertD502/home-assistant-petkit) or [hasscc/petkit](https://github.com/hasscc/petkit) please note that a clean reinstall is required.
 Devices and entities from the previous integration are not compatible with this new version.
