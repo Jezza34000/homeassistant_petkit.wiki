@@ -27,7 +27,7 @@ Basic configuration is simple, just follow the instructions when setting up the 
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/config.png"/></a>
 
-### Media Configuration
+### Media options
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/media_options.png"/></a>
 
@@ -48,7 +48,7 @@ Basic configuration is simple, just follow the instructions when setting up the 
 - **Event type for download**: The event type to download media (default: Eat, Feed, Toileting)
 - **Delete media after (days)**: The number of days to keep media files (default: 3). Set to 0 to keep all files.
 
-### Advanced Bluetooth Relay Configuration
+### Bluetooth options
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/bt_options.png"/></a>
 
