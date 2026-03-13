@@ -27,12 +27,7 @@ Basic configuration is simple, just follow the instructions when setting up the 
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/config.png"/></a>
 
-### General Settings
-
-- **Polling interval**: The interval in seconds to query the Petkit API (default: 60)
-- **Smart polling**: Enables adaptive scanning to reduce polling interval when device is active or an event is detected (default: enabled)
-
-### Advanced Media Configuration
+### Media Configuration
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/media_options.png"/></a>
 
