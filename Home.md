@@ -2,7 +2,7 @@
 
 - **[Supported Devices](Supported-Devices)** - Complete list of compatible devices
 - **[Installation](Installation)** - Complete installation guide via HACS
-- **[Migration](Migration)** - Migration from RobertD502 integration
+- **[Migration](Migration)** - Migration from RobertD502 or hasscc integration
 - **[Configuration](Configuration)** - Basic and advanced configuration
 - **[Live Stream Modes](Live-Stream-Modes)** - Live stream options
 - **[Media Management](Media-Management)** - Photo and video management
