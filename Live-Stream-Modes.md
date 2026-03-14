@@ -37,8 +37,18 @@ Example external go2rtc source using query-token auth:
 ```yaml
 streams:
   petkit_camera:
-    - webrtc:http://HOME_ASSISTANT/api/petkit/whep_mirror/DEVICE_ID?token=LONG_LIVED_ACCESS_TOKEN
+    - webrtc:http://HOME_ASSISTANT:HA_PORT/api/petkit/whep_mirror/DEVICE_ID?token=LONG_LIVED_ACCESS_TOKEN
 ```
+
+> How to create a Long-Lived Access Token in Home Assistant ?
+
+* Open Home Assistant.
+* Click your user profile (bottom-left corner).
+* Scroll down to the Long-Lived Access Tokens section.
+* Click Create Token.
+* Give it a name (for example Petkit Stream).
+* Copy the generated token
+
 
 Side effects of enabling `Always-on Rebroadcast`:
 
