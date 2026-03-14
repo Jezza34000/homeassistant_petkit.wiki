@@ -4,6 +4,7 @@
 - **[Installation](Installation)** - Complete installation guide via HACS
 - **[Migration](Migration)** - Migration from RobertD502 integration
 - **[Configuration](Configuration)** - Basic and advanced configuration
+- **[Live Stream Modes](Live-Stream-Modes)** - Live stream options
 - **[Media Management](Media-Management)** - Photo and video management
 - **[Recommended Cards](Recommended-Cards)** - Custom cards to enhance your dashboard
 - **[Translations](Translations)** - Language support and contribution guide
