@@ -6,7 +6,25 @@ By default, Petkit live video stays in the lightweight direct mode.
 - The `Always-on Rebroadcast` option is disabled by default.
 - In this mode, the stream is not exposed as a generic HA stream source for other consumers such as custom WebRTC cards, dashboard cards that expect `stream_source()`, or external tools you want to feed from Home Assistant.
 
-If you want to reuse the stream outside the native HA camera viewer, enable `Always-on Rebroadcast` in the integration options.
+### How to enable it?
+
+> ⚠️ This is an advanced feature that is highly resource-intensive (CPU and Network).
+> If you are not 100% sure why you need this, or if you don't fully understand the technical implications.\
+> Leave it disabled !
+
+
+It must be modified manually via the integration files:
+1. Open File Editor (or VS Code Server) in Home Assistant.
+2. Navigate to: `custom_components/petkit/`
+3. Open the file: `const.py`
+4. Locate the following line:
+```python
+DEFAULT_ALWAYS_ON_STREAM = False
+```
+5. Change the value to `True`
+6. Save the file
+7. Restart Home Assistant.
+
 
 When `Always-on Rebroadcast` is enabled:
 
