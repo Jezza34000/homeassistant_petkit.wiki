@@ -8,6 +8,9 @@ By default, Petkit live video stays in the lightweight direct mode.
 
 ### How to enable it?
 
+> ⚠️⚠️⚠️ DON'T ENABLE THIS FEATURE FOR NOW\
+> AN ISSUE HAS BEEN REPORTED HERE => https://github.com/Jezza34000/homeassistant_petkit/issues/185
+
 > ⚠️ This is an advanced feature that is highly resource-intensive (CPU and Network).
 > If you are not 100% sure why you need this, or if you don't fully understand the technical implications.\
 > Leave it disabled !
