@@ -1,40 +1,4 @@
-## Live Stream Modes
-
-By default, Petkit live video stays in the lightweight direct mode.
-
-- The camera can be viewed from Home Assistant's native camera interface.
-- The `Always-on Rebroadcast` option is disabled by default.
-- In this mode, the stream is not exposed as a generic HA stream source for other consumers such as custom WebRTC cards, dashboard cards that expect `stream_source()`, or external tools you want to feed from Home Assistant.
-
-### How to enable it?
-
-> ⚠️⚠️⚠️ DON'T ENABLE THIS FEATURE FOR NOW\
-> AN ISSUE HAS BEEN REPORTED HERE => https://github.com/Jezza34000/homeassistant_petkit/issues/185
-
-> ⚠️ This is an advanced feature that is highly resource-intensive (CPU and Network).
-> If you are not 100% sure why you need this, or if you don't fully understand the technical implications.\
-> Leave it disabled !
-
-
-It must be modified manually via the integration files:
-1. Open File Editor (or VS Code Server) in Home Assistant.
-2. Navigate to: `custom_components/petkit/`
-3. Open the file: `const.py`
-4. Locate the following line:
-```python
-DEFAULT_ALWAYS_ON_STREAM = False
-```
-5. Change the value to `True`
-6. Save the file
-7. Restart Home Assistant.
-
-
-When `Always-on Rebroadcast` is enabled:
-
-- The original Petkit camera entity exposes a generic stream source through HA-managed go2rtc.
-- The same camera entity also exposes rebroadcast attributes such as `stream_source_url`, `whep_internal_url`, and `whep_mirror_url`.
-- The rebroadcast stream can be reused by other consumers, such as custom WebRTC cards, dashboard views, go2rtc, or other integrations that need a reusable camera stream.
-- Browser viewers and external consumers can share the same upstream Petkit session instead of competing for separate sessions.
+## Live Stream
 
 ### Rebroadcast endpoints
 
