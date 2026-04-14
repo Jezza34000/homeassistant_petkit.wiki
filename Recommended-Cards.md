@@ -16,9 +16,9 @@ These custom cards will take your Petkit dashboard to the next level.
 
 ```yaml
 type: custom:dispenser-schedule-card
-entity: sensor.yumshare_raw_distribution_data
 editable: never
 device:
+  entity: sensor.YOU_FEEDER_raw_distribution_data
   type: custom
   max_entries: 15
   min_amount: 1
