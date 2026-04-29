@@ -40,6 +40,14 @@ Check detailled information here : **[Media Management](Media-Management)** - Ph
 - **Enable bluetooth relay**: Enables bluetooth relay for fountains with bluetooth, you need a relay device (default: enabled)
 - **Bluetooth refresh interval**: The interval in minutes to scan bluetooth devices (default: 30)
 
+### Notifications options
+
+<a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/notifications_options.png"/></a>
+
+In this section, you can enable or disable persistent notifications in Home Assistant that you want to receive from your Petkit devices.
+
+By default, all notifications from devices are enabled.
+
 
 ## Configuration Troubleshooting
 
