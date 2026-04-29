@@ -31,7 +31,7 @@ Basic configuration is simple, just follow the instructions when setting up the 
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/media_options.png"/></a>
 
-Check detailled information here : - **[Media Management](Media-Management)** - Photo and video management
+Check detailled information here : **[Media Management](Media-Management)** - Photo and video management
 
 ### Bluetooth options
 
