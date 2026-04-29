@@ -31,22 +31,7 @@ Basic configuration is simple, just follow the instructions when setting up the 
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/media_options.png"/></a>
 
-> **⚠️ IMPORTANT**
-> 
-> It's recommended to use external storage for storing media files. Since the device can generate many media files, this can quickly fill your Home Assistant storage. Especially if you have the "Retrieve videos" option enabled.
->
-> ℹ️ You can mount external storage in Home Assistant via: `Settings` > `System` > `Storage` > `Add network storage`. Once mounted, use the path `/your_storage_name` to store media files on that storage.
->
-> ⚠️ Important: Don't use the full path shown in the "Remote share path" field, it won't work. Also, keep in mind that paths are case-sensitive.
-
-#### Available Media Options
-
-- **Media path**: The path for storing media files (default: /media)
-- **Media refresh interval**: The interval in minutes to refresh the media list (default: 5)
-- **Retrieve images**: Enables image retrieval for feeders/litters with camera (default: enabled)
-- **Retrieve videos**: Enables video retrieval for feeders/litters with camera (default: disabled)
-- **Event type for download**: The event type to download media (default: Eat, Feed, Toileting)
-- **Delete media after (days)**: The number of days to keep media files (default: 3). Set to 0 to keep all files.
+Check detailled information here : - **[Media Management](Media-Management)** - Photo and video management
 
 ### Bluetooth options
 
