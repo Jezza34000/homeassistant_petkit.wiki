@@ -30,6 +30,12 @@
 
 ## ⛲ Water Fountains
 
+> [!IMPORTANT]
+>
+> Fountains that communicate **only via Bluetooth** (all models excepted "Eversweet ULTRA AI") can be discovered by this integration **only if you own another compatible Petkit device capable of acting as a Bluetooth relay** (such as a feeder or a litter box).
+>
+> **Direct Bluetooth communication between this integration and the fountain is not supported.**
+
 | **Name** | **Device** | **Status** |
 |---------|--------------|------------|
 | Eversweet Solo 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/5w5.png" width="40"/></a> | ✅ Supported |
