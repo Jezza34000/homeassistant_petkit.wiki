@@ -11,9 +11,9 @@
 | Fresh Element Solo | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4.png" width="40"/></a> | ✅ Supported |
 | Fresh Element Gemini | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4s.png" width="40"/></a> | ✅ Supported |
 | YumShare Solo | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4h.png" width="40"/></a> | ✅ Supported |
-| YumShare Solo 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4h.2.png" width="40"/></a> | ⏳ Not tested, but should work |
+| YumShare Solo 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4h.2.png" width="40"/></a> | ✅ Supported |
 | YumShare Dual-hopper | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.png" width="40"/></a> | ✅ Supported |
-| YumShare Dual-hopper 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.2.png" width="40"/></a> | ⏳ Not tested, but should work |
+| YumShare Dual-hopper 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/d4sh.2.png" width="40"/></a> | ✅ Supported |
 
 
 ## 🚽 Automatic Litters
@@ -27,6 +27,7 @@
 | Purobot Max Pro 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t5.2.png" width="40"/></a> | ✅ Supported |
 | Purobot Ultra | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t6.png" width="40"/></a> | ✅ Supported |
 | Purobot Crystal Duo | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/t7.png" width="40"/></a> | ✅ Supported |
+| Purobot Max 3 |  | ⏳ Not tested, but should work |
 
 ## ⛲ Water Fountains
 
@@ -45,7 +46,7 @@
 | Eversweet Max | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.png" width="40"/></a> | ✅ Supported |
 | Eversweet Max 2 | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.2.png" width="40"/></a> | ✅ Supported |
 | Eversweet Max 2 UVC | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/ctw3.3.png" width="40"/></a> | ✅ Supported |
-| Eversweet ULTRA AI | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/w7h.png" width="40"/></a> | ⚠️ Need tester |
+| Eversweet ULTRA AI | <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/devices/w7h.png" width="40"/></a> | ✅ Supported |
 
 ## 🧴 Air Purifiers
 
