@@ -6,16 +6,16 @@ These custom cards will take your Petkit dashboard to the next level.
 
 <a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/feeder_card.png" width="400"></a>
 
-**➡️ Get it here:** [schedule-card](https://github.com/cristianchelu/dispenser-schedule-card)  
+**➡️ Get it here:** [dispenser-schedule-card](https://github.com/cristianchelu/dispenser-schedule-card)  
 *Thanks to @cristianchelu for this card.*
 
-### Schedule Card Installation
+### Dispenser schedule card : Installation & configuration
 
 1. Add this card to your HA with HACS: https://github.com/cristianchelu/dispenser-schedule-card
 2. Configure card directly inside UI :
-   2.1. Select 'Device type' : 'PetKit'
-   2.2. Select your feeder in 'Device'
-3. Save
+3. Select 'Device type' : 'PetKit'
+4. Select your feeder in 'Device'
+5. Save
 
 ## 🎴 Petkit Device Cards
 
