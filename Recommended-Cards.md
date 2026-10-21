@@ -4,7 +4,7 @@ These custom cards will take your Petkit dashboard to the next level.
 
 ## 📅 Schedule Card for Feeders
 
-<a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/feed_plan2.png" width="400"></a>
+<a href=""><img src="https://raw.githubusercontent.com/Jezza34000/homeassistant_petkit/refs/heads/main/images/feeder_card.png" width="400"></a>
 
 **➡️ Get it here:** [schedule-card](https://github.com/cristianchelu/dispenser-schedule-card)  
 *Thanks to @cristianchelu for this card.*
@@ -12,77 +12,10 @@ These custom cards will take your Petkit dashboard to the next level.
 ### Schedule Card Installation
 
 1. Add this card to your HA with HACS: https://github.com/cristianchelu/dispenser-schedule-card
-2. In the card configuration, paste this:
-
-```yaml
-type: custom:dispenser-schedule-card
-editable: never
-device:
-  entity: sensor.YOU_FEEDER_raw_distribution_data
-  type: custom
-  max_entries: 15
-  min_amount: 1
-  max_amount: 20
-  step_amount: 1
-  status_map:
-    - 0 -> pending
-    - 1 -> dispensed_schedule
-    - 2 -> dispensed_remote
-    - 3 -> dispensed_local
-    - 6 -> unknown
-    - 7 -> cancelled
-    - 8 -> skipped
-    - 9 -> error
-  status_pattern: >-
-    (?<id>[0-9]{1,2}),(?<hour>[0-9]{1,2}),(?<minute>[0-9]{1,2}),(?<amount>[0-9]{1,3}),(?<status>[0-9]{1}),?
-alternate_unit:
-  unit_of_measurement: g
-  conversion_factor: 10
-  approximate: true
-display:
-  pending:
-    icon: mdi:clock-outline
-    label: pending
-  dispensed_schedule:
-    color: var(--success-color)
-    icon: mdi:clock-check-outline
-    label: Dispensed (scheduled)
-  dispensed_remote:
-    color: var(--success-color)
-    icon: mdi:cellphone-check
-    label: Dispensed (remote app)
-  dispensed_local:
-    color: var(--success-color)
-    icon: mdi:account-check
-    label: Dispensed (locally)
-  unknown:
-    color: var(--warning-color)
-    icon: mdi:progress-question
-    label: Unknown state
-  cancelled:
-    color: var(--warning-color)
-    icon: mdi:cancel
-    label: Cancelled
-  skipped:
-    color: var(--label-badge-grey)
-    icon: mdi:skip-next-circle-outline
-    label: Skipped (surplus control)
-  error:
-    color: var(--error-color)
-    icon: mdi:alert-circle
-    label: Failed
-```
-
-### Schedule Card Compatibility
-
-> **⚠️ Important Note**
->
-> Not all feeders support this feature. If you don't have the `raw_distribution_data` sensor, your feeder is not supported.
-
-### Compatible Feeders
-- YumShare Solo
-- YumShare Dual-hopper
-- Fresh Element (certain models)
+2. Configure card directly inside UI :
+   2.1. Select 'Device type' : 'PetKit'
+   2.2. Select your feeder in 'Device'
+3. Save
 
 ## 🎴 Petkit Device Cards
 
