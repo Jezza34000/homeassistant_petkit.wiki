@@ -24,6 +24,13 @@ These custom cards will take your Petkit dashboard to the next level.
 **➡️ Get them here:** [petkit-device-cards](https://github.com/homeassistant-extras/petkit-device-cards)  
 *Thanks to @warmfire540 for these cards.*
 
+## ℹ️ Petkit Fresh Element Card
+
+<a href=""><img src="https://github.com/Rimfire03/Petkit-Fresh-Element-Card/blob/main/docs/screenshot.png" width="400"></a>
+
+**➡️ Get them here:** [🐶 Petkit Fresh Element Card](https://github.com/Rimfire03/Petkit-Fresh-Element-Card)  
+*Thanks to @Rimfire03 for these cards.*
+
 ### Available Card Types
 
 #### Feeder Card
